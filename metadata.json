@@ -1,0 +1,10 @@
+{
+  "name": "EduScan",
+  "description": "AI-powered OMR scanner for teachers to grade exams instantly using their mobile camera.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
